@@ -50,6 +50,10 @@ The server uses the `@modelcontextprotocol/sdk` to implement the MCP specificati
 
 The project leverages Bert Hubert's tkconv service as its primary data source, which provides a more accessible API than the official Dutch Parliament APIs.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/r-huijts-opentk-mcp).
+
 ## Features
 
 ### Core Parliamentary Data Access
